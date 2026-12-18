@@ -1,0 +1,3 @@
+I: Using Apktool 2.9.3
+brut.directory.DirectoryException: file must be a directory: decompiled_file_viewer
+FV exit=1
