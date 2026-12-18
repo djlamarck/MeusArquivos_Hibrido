@@ -1,0 +1,29 @@
+I: Using Apktool 2.9.3
+I: Checking whether sources has changed...
+I: Checking whether sources has changed...
+I: Checking whether sources has changed...
+I: Checking whether sources has changed...
+I: Checking whether sources has changed...
+I: Checking whether resources has changed...
+I: Building resources...
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:1818: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:1820: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:30: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:2098: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:2100: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:89: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:91: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:92: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values-watch/colors.xml:6: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values-watch/colors.xml:8: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:2112: error: resource android:color/primary_text_light not found.
+W: /tmp/apkwork/merged/res/values/fv_merged.xml:2120: error: resource android:color/background_light not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:130: error: resource android:color/transparent not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:179: error: resource android:color/white not found.
+W: /tmp/apkwork/merged/res/values/colors.xml:180: error: resource android:color/black not found.
+W: /tmp/apkwork/merged/res/values-v31/fv_merged.xml:3: error: resource android:color/system_neutral1_1000 not found.
+W: /tmp/apkwork/merged/res/values-v31/fv_merged.xml:5: error: resource android:color/system_neutral1_900 not found.
+W: /tmp/apkwork/merged/res/values-v31/fv_merged.xml:7: error: resource android:color/system_neutral1_0 not found.
+W: /tmp/apkwork/merged/res/values-v31/fv_merged.xml:9: error: resource android:color/system_neutral1_800 not found.
+W: /tmp/apkwork/merged/res/values-v31/fv_merged.xml:11: error: resource android:color/system_neutral1_700 not found.
+brut.androlib.exceptions.AndrolibException: brut.common.BrutException: could not exec (exit code = 1): [/tmp/brut_util_Jar_57802306541259400283632648427071663379.tmp, link, -o, /tmp/APKTOOL12560571878263670937.tmp, --no-auto-version, --no-version-vectors, --no-version-transitions, --no-resource-deduping, --allow-reserved-package-id, --no-compile-sdk-metadata, --warn-manifest-validation, -0, arsc, --manifest, /tmp/apkwork/merged/AndroidManifest.xml, /tmp/apkwork/merged/build/resources.zip]
