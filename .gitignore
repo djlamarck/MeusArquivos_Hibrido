@@ -1,0 +1,9 @@
+# Build outputs
+app/build/
+build/
+*.apk
+
+# Signing material (never commit)
+*.keystore
+*.jks
+*.p12
